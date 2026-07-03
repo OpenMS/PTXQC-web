@@ -11,7 +11,4 @@ wf.show_execution_section()
 if wf.has_report():
     import streamlit as st
     st.success("✅ Report ready. Next step:")
-    try:
-        st.page_link("content/ptxqc_results.py", label="**4. Report**", icon="📊")
-    except Exception:  # no navigation context (e.g. single-page test run)
-        pass
+    st.page_link("content/ptxqc_results.py", label="**4. Report**", icon="📊")

@@ -11,7 +11,4 @@ wf.show_file_upload_section()
 if wf.has_inputs():
     import streamlit as st
     st.success("✅ Data uploaded. Next step:")
-    try:
-        st.page_link("content/ptxqc_configure.py", label="**2. Configure**", icon="⚙️")
-    except Exception:  # no navigation context (e.g. single-page test run)
-        pass
+    st.page_link("content/ptxqc_configure.py", label="**2. Configure**", icon="⚙️")
