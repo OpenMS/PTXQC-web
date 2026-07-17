@@ -10,4 +10,6 @@ wf.show_parameter_section()
 # Configuration is optional — always offer the link to step 3.
 import streamlit as st
 st.divider()
-st.page_link("content/ptxqc_run.py", label="Next: **3. Create Report**", icon="🚀")
+st.page_link(
+    "content/ptxqc_run.py", label="Next step: **3. Create Report**", icon="➡️"
+)
