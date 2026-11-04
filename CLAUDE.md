@@ -205,7 +205,7 @@ Three styles live side by side — match the one that fits:
 - `tests/ptxqc_yaml_parity.R` is an **R-side** parity check (not run by pytest) asserting the generated YAML matches PTXQC-web's.
 
 **CI workflows:**
-- `ci.yml` — installs `requirements.txt` + `pytest fakeredis`, runs `python -m pytest test_gui.py tests/` (Ubuntu, Python 3.10 to match the image).
+- `ci.yml` — installs `requirements.txt` + `pytest fakeredis`, runs `python -m pytest test_gui.py tests/` (Ubuntu, Python 3.11 to match the image).
 - `pylint.yml` — the lint command above.
 - `build-and-test.yml` — validates k8s manifests (kubeconform), builds the **single linux/amd64** `simple` image, health-checks it under **apptainer** (read-only root, host UID, bind-mount contract) then publishes the SIF to GHCR via ORAS, and exercises **kind**-based **nginx** and **Traefik** k8s deploys against both ingress hostnames.
 - `ghcr-cleanup.yml` — prunes old GHCR images.
