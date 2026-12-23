@@ -6,4 +6,10 @@ updates:
       interval: "weekly"  # Checks for updates every week
     commit-message:
       prefix: "deps"  # Prefix for pull request titles
+    # The app runs on Python 3.10 (Dockerfile_simple, CI). Streamlit 1.66 and
+    # later require Python 3.11, so pip cannot install them here. Drop this
+    # entry when the app moves to Python 3.11.
+    ignore:
+      - dependency-name: "streamlit"
+        versions: [">=1.66"]
     open-pull-requests-limit: 5  # Limit the number of open PRs at a time
